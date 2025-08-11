@@ -1,0 +1,1 @@
+{"version":3,"file":"Tip.d.ts","sourceRoot":"","sources":["../../../../../src/components/View/subView/Tip/Tip.ts"],"names":[],"mappings":"AAAA,OAAO,cAAc,MAAM,8CAA8C,CAAC;AAE1E,cAAM,GAAI,SAAQ,cAAc;IAC9B,QAAQ,EAAE,OAAO,CAAC;gBAEN,MAAM,EAAE,WAAW;IAK/B,cAAc,CAAC,KAAK,EAAE,OAAO,GAAG,IAAI;IAIpC,SAAS,CAAC,aAAa,IAAI,IAAI;IAM/B,MAAM,IAAI,IAAI;CASf;AAED,eAAe,GAAG,CAAC"}

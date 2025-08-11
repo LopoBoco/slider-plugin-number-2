@@ -1,0 +1,1 @@
+{"version":3,"file":"MyEvent.d.ts","sourceRoot":"","sources":["../../../src/components/EventCreator/MyEvent.ts"],"names":[],"mappings":"AAAA,cAAM,OAAO,CAAC,CAAC;IACb,IAAI,EAAE,MAAM,CAAC;IAEb,SAAS,EAAE,KAAK,CAAC,CAAC,CAAC,CAAC;gBAER,IAAI,EAAE,MAAM;IAKxB,gBAAgB,CAAC,QAAQ,EAAE,CAAC;CAG7B;AAED,eAAe,OAAO,CAAC"}

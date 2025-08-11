@@ -1,0 +1,178 @@
+$blockName: 'jq-slider';
+
+body {
+  background-color: #faf7f6;
+}
+.control-panel__input {
+  background-color: #f6f6fa;
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+.#{$blockName} {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  height: 10px;
+  border: 1px solid rgba(#000000, 0.7);
+  border-radius: 10px;
+  touch-action: none;
+
+  &__handle {
+    position: absolute;
+    top: 50%;
+    z-index: 1;
+    box-sizing: border-box;
+    width: 20px;
+    height: 20px;
+    background: #ff8831;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    cursor: grab;
+    touch-action: none;
+  }
+
+  &__tip {
+    position: absolute;
+    top: 50%;
+    box-sizing: border-box;
+    min-width: 20px;
+    min-height: 20px;
+    padding: 2px;
+    white-space: nowrap;
+    text-align: center;
+    border: 1px solid rgba(black, 0.5);
+    border-radius: 7px;
+    transform: translate(-50%, -150%);
+    cursor: grab;
+    touch-action: none;
+  }
+
+  &__track {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 0;
+    box-sizing: border-box;
+    width: 100%;
+    cursor: pointer;
+    touch-action: none;
+  }
+
+  &__progress {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    background: rgba(#ff8831, 0.8);
+    touch-action: none;
+  }
+
+  &__scale {
+    position: absolute;
+    top: 15px;
+    display: flex;
+    box-sizing: border-box;
+    width: 100%;
+    height: 1px;
+    background: rgba(black, 0.7);
+    touch-action: none;
+  }
+
+  &__scale-pip {
+    position: absolute;
+    z-index: 2;
+    box-sizing: border-box;
+    width: 1px;
+    height: 7px;
+    background-color: inherit;
+    cursor: pointer;
+    touch-action: none;
+  }
+
+  &__scale-pip:first-child,
+  &__scale-pip:last-child{
+    top: -4px;
+    height: 4px;
+
+    cursor: pointer;
+
+    .#{$blockName}__scale-label {
+      top: -33px;
+      font-size: 16px;
+    }
+  }
+
+  &__scale-label {
+    position: absolute;
+    top: 10px;
+    right: 50%;
+    box-sizing: border-box;
+    color: rgba(black, 0.7);
+    font-size: 12px;
+    transform: translate(50%, 0);
+    touch-action: none;
+  }
+}
+
+.jq-slider_vertical {
+  width: 10px;
+  height: 100%;
+
+  .#{$blockName} {
+    &__handle {
+      position: absolute;
+      top: 50%;
+      transform: translate(-30%, -50%);
+    }
+
+    &__tip {
+      left: 20px;
+      transform: translate(0%, -50%);
+    }
+
+    &__track {
+      height: 100%;
+    }
+
+    &__scale {
+      top: 0;
+      right: 15px;
+      width: 1px;
+      height: 100%;
+    }
+
+    &__scale-pip {
+      right: 0;
+      width: 7px;
+      height: 1px;
+      cursor: pointer;
+    }
+
+    &__scale-pip:first-child,
+    &__scale-pip:last-child {
+      left: 0;
+      width: 4px;
+      height: 1px;
+      cursor: pointer;
+
+      .#{$blockName}__scale-label {
+        top: 0;
+        left: 25px;
+        font-size: 16px;
+      }
+    }
+
+    &__scale-label {
+      position: absolute;
+      top: 50%;
+      right: 15px;
+      font-size: 12px;
+      transform: translate(0%, -50%);
+    }
+  }
+}
+
+.js-slider__scale-label_hidden {
+  opacity: 0;
+}
