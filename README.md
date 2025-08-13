@@ -6,6 +6,12 @@ https://lopoboco.github.io/slider-plugin-number-2/
 
 ------
 
+### Развертывание
+##### Клонирование репозитория:
+```
+git clone https://github.com/LopoBoco/slider-plugin-number-2.git
+```
+
 ##### Разработка:
 ```
 npm run start
@@ -70,6 +76,16 @@ $('#slider').jqSlider('getState')
 
 ### UML
 ![UML](/UML/js-slider.drawio.png)
+
+### Использованные инструменты
+- Typescript 5
+- Webpack 5
+- Babel 7
+- Jest 29
+- jQuery 3
+- Pug 3
+- Sass 1
+- Cross-env 7
 
 
 
